@@ -11,3 +11,5 @@ A responsive gaming website built using HTML, CSS, and JavaScript.
 ## Screenshots
 ![Home](screenshots/home.png)
 ![Games](screenshots/games.png)
+![Contact](screenshots/about.png)
+![About](screenshots/contact.png)
